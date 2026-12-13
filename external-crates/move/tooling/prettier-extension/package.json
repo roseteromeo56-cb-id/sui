@@ -81,6 +81,6 @@
 		"prettier": "^3.3.2"
 	},
 	"devDependencies": {
-		"@vscode/vsce": "^3.2.1"
+		"@vscode/vsce": "^4.1.1"
 	}
 }
